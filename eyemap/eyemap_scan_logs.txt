@@ -1,0 +1,72 @@
+[19:35:56] Error: Target cannot be empty.
+[19:39:33] Starting scan on 0.0.0.0 (Ports 1-1024)...
+[19:39:33] Resolved target to IP: 0.0.0.0
+[19:39:42] Scan complete. Found 0 open ports.
+[19:39:42] No open ports found.
+[19:41:05] Starting network discovery...
+[19:41:07] Discovery complete.
+[19:41:50] Comment updated for 98:00:6A:D0:7A:C0
+[19:43:13] Starting scan on 192.168.1.47 (Ports 1-200)...
+[19:43:14] Scan complete. Found 0 open ports.
+[19:43:14] No open ports found.
+[19:43:17] Starting scan on 192.168.1.12 (Ports 1-200)...
+[19:43:17] [*] Port 139: OPEN
+[19:43:17] [*] Port 135: OPEN
+[19:43:18] Scan complete. Found 2 open ports.
+[19:48:22] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:23] Scan complete. Found 0 open ports.
+[19:48:23] No open ports found.
+[19:48:29] Starting scan on 192.168.1.47 (Ports 1-250)...
+[19:48:30] Scan complete. Found 0 open ports.
+[19:48:30] No open ports found.
+[19:48:32] Starting scan on 192.168.1.1 (Ports 1-250)...
+[19:48:32] [*] Port 53: OPEN
+[19:48:32] [*] Port 80: OPEN
+[19:48:33] Scan complete. Found 2 open ports.
+[19:48:36] Starting scan on 192.168.1.1 (Ports 1-250)...
+[19:48:36] [*] Port 80: OPEN
+[19:48:36] [*] Port 53: OPEN
+[19:48:36] Scan complete. Found 2 open ports.
+[19:48:40] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:40] [*] Port 135: OPEN
+[19:48:40] [*] Port 139: OPEN
+[19:48:41] Scan complete. Found 2 open ports.
+[19:48:43] Starting scan on 192.168.1.1 (Ports 1-250)...
+[19:48:43] [*] Port 53: OPEN
+[19:48:43] [*] Port 80: OPEN
+[19:48:43] Scan complete. Found 2 open ports.
+[19:48:45] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:45] [*] Port 139: OPEN
+[19:48:45] [*] Port 135: OPEN
+[19:48:45] Scan complete. Found 2 open ports.
+[19:48:47] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:47] [*] Port 139: OPEN
+[19:48:47] [*] Port 135: OPEN
+[19:48:48] Scan complete. Found 2 open ports.
+[19:48:48] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:48] [*] Port 139: OPEN
+[19:48:48] [*] Port 135: OPEN
+[19:48:48] Scan complete. Found 2 open ports.
+[19:48:52] Starting network discovery...
+[19:48:53] Discovery complete.
+[19:48:59] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:48:59] [*] Port 135: OPEN
+[19:48:59] [*] Port 139: OPEN
+[19:48:59] Scan complete. Found 2 open ports.
+[19:50:09] Starting network discovery...
+[19:50:10] Discovery complete.
+[19:50:11] Starting network discovery...
+[19:50:12] Discovery complete.
+[19:50:29] Starting scan on 192.168.1.1 (Ports 1-250)...
+[19:50:29] [*] Port 53: OPEN
+[19:50:29] [*] Port 80: OPEN
+[19:50:29] Scan complete. Found 2 open ports.
+[19:50:31] Starting scan on 192.168.1.12 (Ports 1-250)...
+[19:50:32] [*] Port 139: OPEN
+[19:50:32] [*] Port 135: OPEN
+[19:50:32] Scan complete. Found 2 open ports.
+[19:50:36] Starting scan on 192.168.1.47 (Ports 1-250)...
+[19:50:37] Scan complete. Found 0 open ports.
+[19:50:37] No open ports found.
+[19:55:56] Starting network discovery...
+[19:55:58] Discovery complete.
